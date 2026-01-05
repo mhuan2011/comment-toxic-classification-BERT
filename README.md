@@ -17,3 +17,6 @@ pip install transformers datasets scikit-learn pandas numpy matplotlib seaborn k
 
 ### Link Colab
 https://colab.research.google.com/drive/1LQkx6Aum6tw-F0NRSoO94QV62QrrECxe?usp=sharing
+
+### Link báo cáo
+https://docs.google.com/document/d/1_DQJZycXu5lfGW5OvSKiIWul97g1qAwC6lunZhGqwEk/edit?usp=sharing
