@@ -355,7 +355,7 @@ plt.show()
 
 !pip install streamlit pyngrok matplotlib
 
-!ngrok config add-authtoken 2vkvVxF4RxRJOreVj1kZFcjo3yR_4M1arMgKLJ6FcHkSzLBAC
+!ngrok config add-authtoken "YOUR_API_KEY"
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
